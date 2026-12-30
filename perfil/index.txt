@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/septenario-app/_next/static/chunks/20aut_y798stn.js"
+3:"/septenario-app/_next/static/chunks/0yjct4at_k2-w.js"
+4:"/septenario-app/_next/static/chunks/2c-uhrhi85uj-.js"
+5:"/septenario-app/_next/static/chunks/1sa4_oy3oqjxd.js"
+6:I[52839,["$2","$3","$4","$5"],"Shell"]
+7:I[88287,["$2","$3","$4","$5"],"default"]
+8:"/septenario-app/_next/static/chunks/27074rryxsfjp.js"
+9:I[2140,["$2","$3","$4","$5","$8"],"default"]
+a:I[74895,["$2","$3","$4","$5"],"default"]
+b:I[4561,["$2","$3","$4","$5"],""]
+c:I[67730,["$2","$3","$4","$5"],"DialogHost"]
+d:I[83418,["$2","$3","$4","$5"],"ToastHost"]
+11:"/septenario-app/_next/static/chunks/1mo9kw2mcwhzd.js"
+12:"/septenario-app/_next/static/chunks/2zeddxp4oa-k3.js"
+13:I[35117,["$2","$3","$4","$5","$11","$12"],"ProfileScreen"]
+14:I[51858,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[51858,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[51858,["$2","$3","$4","$5"],"$1a"]
+1d:I[52576,["$2","$3","$4","$5"],"default",1]
+:HL["/septenario-app/_next/static/chunks/1np62jf-emrln.css","style"]
+:HL["/septenario-app/_next/static/chunks/3p162u7wq7c60.css","style"]
+:HL["/septenario-app/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/septenario-app/_next/static/media/80099d840e1750ba-s.p.23ep72p29q6zo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+f:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{}],[["$","script","script-0",{"src":"/septenario-app/_next/static/chunks/1mo9kw2mcwhzd.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/septenario-app/_next/static/chunks/2zeddxp4oa-k3.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":"perfil","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","perfil",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/septenario-app/_next/static/chunks/1np62jf-emrln.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/septenario-app/_next/static/chunks/3p162u7wq7c60.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/septenario-app/_next/static/chunks/20aut_y798stn.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/septenario-app/_next/static/chunks/0yjct4at_k2-w.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/septenario-app/_next/static/chunks/2c-uhrhi85uj-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/septenario-app/_next/static/chunks/1sa4_oy3oqjxd.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es-AR","className":"Nj-EGW_variable A9ZA3G_variable _2GhXXq_variable","style":{"--ink":"#0F0E13","--card":"#1A1820","--card-raised":"#25222C","--line":"#34303B","--parchment":"#ECE6D8","--parchment-muted":"#A39C8E","--gold":"#C9A961","--gold-soft":"#8F7A4B","--ember":"#D27A5F","--radius-card":"16px","--radius-field":"10px","--serif":"var(--font-display), Georgia, \"Segoe UI Symbol\", \"Apple Symbols\", \"Noto Sans Symbols\", \"Noto Sans Symbols 2\", serif","--serif-italic":"var(--font-italic), Georgia, \"Segoe UI Symbol\", \"Apple Symbols\", \"Noto Sans Symbols\", \"Noto Sans Symbols 2\", serif","--sans":"var(--font-body), system-ui, \"Segoe UI Symbol\", \"Apple Symbols\", \"Noto Sans Symbols\", \"Noto Sans Symbols 2\", sans-serif"},"children":["$","body",null,{"children":[["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/septenario-app/_next/static/chunks/27074rryxsfjp.js","async":true,"nonce":"$undefined"}]],"template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"stack","children":[["$","h1",null,{"className":"title","children":"Esta página no existe"}],["$","p",null,{"className":"prose","children":"Puede que el link esté mal escrito o que la página haya cambiado de lugar."}],["$","$Lb",null,{"className":"_5Gs8ea_button _5Gs8ea_primary","href":"/","children":"Ir al inicio"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[["$","link","0",{"rel":"stylesheet","href":"/septenario-app/_next/static/chunks/1np62jf-emrln.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/septenario-app/_next/static/chunks/3p162u7wq7c60.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"6dpFR8y05EmREjiKjpNI1"}
+f:C
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0F0E13"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+1e:I[49310,["$2","$3","$4","$5"],"IconMark"]
+16:null
+1c:[["$","title","0",{"children":"Perfil · Septenario"}],["$","meta","1",{"name":"description","content":"Los siete planetas, hora por hora: tu carta natal, las horas planetarias de cada día y los tránsitos que tocan tu carta."}],["$","meta","2",{"name":"application-name","content":"Septenario"}],["$","link","3",{"rel":"manifest","href":"/septenario-app/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"format-detection","content":"telephone=no, date=no, address=no, email=no"}],["$","link","6",{"rel":"icon","href":"/septenario-app/icon.png?icon.0vd-l6r10jq_0.png","sizes":"48x48","type":"image/png"}],["$","link","7",{"rel":"apple-touch-icon","href":"/septenario-app/apple-icon.png?apple-icon.1xu8h6iftm_cv.png","sizes":"180x180","type":"image/png"}],["$","$L1e","8",{}]]
